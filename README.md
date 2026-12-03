@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FarmDirect: Farmer-to-Customer Marketplace with Customer-Funded Farming
 
 React + Node.js (Express) + MongoDB.
@@ -57,3 +58,7 @@ client/  src/pages/  src/components/ui.jsx  src/api.js  src/AuthContext.jsx
 
 ## Status
 The code has been syntax-checked and the delivery calculation tested. It has **not been run end to end**, because the build environment blocked package installs and had no MongoDB. Expect to fix small issues on first run, and tell me what you see.
+=======
+# farm_direct
+this project about farmar and customer direct service to support the farmars
+>>>>>>> df2d876979492060ef4b28e0df8d36d842be36d8
