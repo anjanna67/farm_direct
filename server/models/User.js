@@ -7,6 +7,10 @@ const userSchema = new mongoose.Schema(
     password: { type: String, required: true },
     phone: { type: String, trim: true },
     role: { type: String, enum: ['farmer', 'customer', 'admin'], required: true },
+
+    // Contact verification by one-time code (separate from the admin's ID verification below)
+    emailVerified: { type: Boolean, default: false },
+    phoneVerified: { type: Boolean, default: false },
     address: { type: String, trim: true },
     location: { lat: Number, lng: Number },
 
